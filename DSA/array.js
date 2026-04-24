@@ -133,7 +133,6 @@ function threeSum(nums) {
                 left++; //need bigger sum
             } else {
                 right--; //need smaller sum
-                
             }
         }
     }
