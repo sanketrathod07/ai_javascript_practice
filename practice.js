@@ -3,30 +3,30 @@
 // console.log(arr.reduce((acc, val) => acc + val, 0));
 
 // Reverse String 
-// const str = "sanket";
-// const reversed = str.split("").reduce((acc, ch) => ch + acc, "")
+const str = "sanket";
+const reversed = str.split("").reduce((acc, ch) => ch + acc, "")
 // console.log(reversed)
 
 // Max Number in String
-// const num = [1, 2, 33, 402, 5];
-// const maxNumber = num.reduce((acc, curr) => {
-//     if (curr > acc) {
-//         acc = curr
-//     }
-//     return acc
-// })
+const num = [1, 2, 33, 402, 5];
+const maxNumber = num.reduce((acc, curr) => {
+    if (curr > acc) {
+        acc = curr
+    }
+    return acc
+})
 
 // console.log(maxNumber)
 
-// const fruits = ["apple", "banana", "apple", "orange", "banana"];
+const fruits = ["apple", "banana", "apple", "orange", "banana"];
 
-// const count = fruits.reduce((acc, fr) => {
-//     acc[fr] = (acc[fr] || 0) + 1;
-//     return acc;
-// }, {})
+const count = fruits.reduce((acc, fr) => {
+    acc[fr] = (acc[fr] || 0) + 1;
+    return acc;
+}, {})
+// console.log(count) // { apple: 2, banana: 2, orange: 1 }
 
 
-// console.log(count)
 
 // const arr = [[1, 2], [[3], 4], [5]];
 
@@ -113,7 +113,7 @@ function reverseString(str) {
     return reversed;
 }
 
-// console.log(reverseString("Interview, Happy"))
+console.log(reverseString("Interview, Happy"))
 
 
 // 344. Reverse String
@@ -221,6 +221,20 @@ function removeDublicates(arr) {
 
 // console.log(removeDublicates([1, 2, 3, 4, 4, 5, 6, 6]))
 
+// Find Dublicate Elements in an array
+
+function findDublicates(arr) {
+    let dublicates = []
+
+    for (let i = 0; i < arr.length - 1; i++) {
+        if (!dublicates.includes(arr[i])) {
+            dublicates.push(arr[i])
+        }
+    }
+    return dublicates;
+}
+
+console.log(findDublicates([1, 2, 3, 4, 5, 5, 2, 3]))
 // Q7. Write a function to count the number of vowels in the word
 
 function countVowels(word) {
@@ -398,4 +412,4 @@ function FactorFind(num) {
     }
     return factor
 }
-console.log(FactorFind(12))
+// console.log(FactorFind(12))
